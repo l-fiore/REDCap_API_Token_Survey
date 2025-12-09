@@ -1,6 +1,6 @@
 {
     "name": "API Token Survey",
-    "description": "Test Module",
+    "description": "Replace the standard 'Request API Token' button in projects with a link to a public survey. Optionally, add a record to the administrator ToDo List on survey submission",
     "namespace": "HNE\\APITokenSurvey",
     "framework-version": 16,
     "authors": [
