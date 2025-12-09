@@ -1,0 +1,76 @@
+{
+    "name": "API Token Survey",
+    "description": "Test Module",
+    "namespace": "HNE\\APITokenSurvey",
+    "framework-version": 16,
+    "authors": [
+        {
+            "name": "Owen Mcdonald",
+            "email": "owen.mcdonald@health.nsw.gov.au",
+            "institution": "Hunter New England Local Health District - HNELHD"
+        }
+    ],
+	"system-settings" : [
+        {
+            "key": "s1",
+            "name": "<strong>Replace API Token Request button</strong>",
+            "type": "descriptive"
+        },
+        {
+            "key": "request-button-text",
+            "name": "Text on the replacement button",
+            "required": true,
+            "type": "text"
+        },
+        {
+            "key": "request-survey-link",
+            "name": "Public link to API Token Request survey",
+            "required": true,
+            "type": "text"
+        },
+        {
+            "key": "prefill-project-id",
+            "name": "Variable name for project id",
+            "required": true,
+            "type": "text"
+        },
+        {
+            "key": "prefill-project-title",
+            "name": "Variable name for project title",
+            "required": true,
+            "type": "text"
+        },
+        {
+            "key": "prefill-username",
+            "name": "Variable name for username",
+            "required": true,
+            "type": "text"
+        },
+        {
+            "key": "enable-todo-entry",
+            "name": "<strong>Create ToDo Entry on Submission</strong>",
+            "type": "checkbox",
+            "super-users-only": true
+        },
+        {
+            "key": "todo-admin-email",
+            "name": "Administrator email address for ToDo entry",
+            "required": true,
+            "type": "text",
+            "branchingLogic": {
+                "field": "enable-todo-entry",
+                "value": true
+            }
+        },
+        {
+            "key": "request-project-id",
+            "name": "Project ID of the API Token Request survey",
+            "required": true,
+            "type": "text",
+            "branchingLogic": {
+                "field": "enable-todo-entry",
+                "value": true
+            }
+        }
+    ]
+}
