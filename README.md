@@ -7,8 +7,9 @@ Create a project to capture the API token requests. Include a field for:
 * Project Title for the token to be created against
 * Email address of the user requesting a token
 
-Enter the field_names in the global configuration of the external module, as well as the public survey link for your new survey and the text to display on the new request button.
-Optionally, add the project id of your new survey and the internal email the request should come from (likely your REDCap administrator email). Note, this email address isn't used to send any emails, it's just stored in your ToDo table as the internal request source.
+In the Global Configuration for the external module, enter the project id of your new survey, the three survey field names above, as well as the text to display on the new request button.
+Optionally, check the Create ToDo Entry and enter the form name of the instrument participants will submit to request an API token to automatically add an entry to the Control Panel ToDo list when a submission is made to your project.
+Note: This is not the instrument name / label. Look for the value in brackets in your Codebook. 
 External module should be enabled on all projects and hidden from non-administrators.
 
 Global Configuration example:
