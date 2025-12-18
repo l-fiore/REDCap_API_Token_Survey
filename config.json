@@ -11,38 +11,38 @@
         }
     ],
 	"system-settings" : [
-        {
-            "key": "s1",
-            "name": "<strong>Replace API Token Request button</strong>",
-            "type": "descriptive"
-        },
-        {
+		{
             "key": "request-button-text",
-            "name": "Text on the replacement button",
+            "name": "<strong>Text on the replacement button</strong>",
             "required": true,
             "type": "text"
         },
         {
-            "key": "request-survey-link",
-            "name": "Public link to API Token Request survey",
+            "key": "s1",
+            "name": "<strong>API Token Request Survey</strong>",
+            "type": "descriptive"
+        },        
+        {
+            "key": "request-project-id",
+            "name": "Project ID",
             "required": true,
             "type": "text"
         },
         {
             "key": "prefill-project-id",
-            "name": "Variable name for project id",
+            "name": "Survey field name for project id",
             "required": true,
             "type": "text"
         },
         {
             "key": "prefill-project-title",
-            "name": "Variable name for project title",
+            "name": "Survey field name for project title",
             "required": true,
             "type": "text"
         },
         {
             "key": "prefill-username",
-            "name": "Variable name for username",
+            "name": "Survey field name for username",
             "required": true,
             "type": "text"
         },
@@ -52,19 +52,9 @@
             "type": "checkbox",
             "super-users-only": true
         },
-        {
-            "key": "todo-admin-email",
-            "name": "Administrator email address for ToDo entry",
-            "required": true,
-            "type": "text",
-            "branchingLogic": {
-                "field": "enable-todo-entry",
-                "value": true
-            }
-        },
-        {
-            "key": "request-project-id",
-            "name": "Project ID of the API Token Request survey",
+		{
+            "key": "todo-form-name",
+            "name": "Instrument form name (not the instrument name / label)",
             "required": true,
             "type": "text",
             "branchingLogic": {
