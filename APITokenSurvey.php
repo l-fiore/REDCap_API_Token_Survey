@@ -44,7 +44,8 @@ class APITokenSurvey extends AbstractExternalModule
 		);
 		
 		if ($row = $result->fetch_assoc()) {
-			return APP_PATH_SURVEY_FULL . "?s=" . $row['hash'];
+			$hash = $this->escape($row['hash']);
+			return APP_PATH_SURVEY_FULL . "?s=" . $hash;
 		} else {
 			$this->log('Unable to get public survey url');
 			return "";
