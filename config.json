@@ -61,6 +61,15 @@
                 "field": "enable-todo-entry",
                 "value": true
             }
-        }
+        },
+		{
+			"key": "todo-comment-field",
+			"name": "Field to enter as todo comment",
+			"type": "text",
+			"branchingLogic": {
+				"field": "enable-todo-entry",
+				"value": true
+			}
+		}
     ]
 }
