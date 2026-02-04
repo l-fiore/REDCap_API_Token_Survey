@@ -190,6 +190,7 @@ class APITokenSurvey extends AbstractExternalModule
         $request_project_id = $this->getSystemSetting('request-project-id');		
 		$enable_todo_entry = $this->getSystemSetting('enable-todo-entry');
 		$todo_form_name = $this->getSystemSetting('todo-form-name');
+		$todo_comment_field = $this->getSystemSetting('todo-comment-field');
 
         if ($project_id == $request_project_id && $enable_todo_entry && $instrument == $todo_form_name) {
 			
@@ -209,8 +210,14 @@ class APITokenSurvey extends AbstractExternalModule
 
                 // Get Project ID
                 $token_project_id = $record_data[0][$prefill_project_id];
-
-                $todo_comment = 'Record Id: ' . $record;
+				
+				// ToDo Comment
+				$todo_comment_contents = $record_data[0][$todo_comment_field];
+				if (empty($todo_comment_contents)) {
+					$todo_comment = 'Record Id: ' . $record;
+				} else {
+					$todo_comment = 'Record Id: ' . $record . ', Comment: ' . $todo_comment_contents;
+				}
 
                 if ($ui_id == 0) {
                     $this->log('Invalid username: ' . $username);
